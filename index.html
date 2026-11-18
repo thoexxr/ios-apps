@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xingran Xu · iOS Apps</title>
+<style>
+  :root{--ink:#16211c;--soft:#5a6b62;--bg:#f7f9f8;--card:#fff;--line:#e3ebe7;--brand:#0f5c40;--brand-soft:#e6f4ee;--accent:#c8f04a;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .wrap{max-width:980px;margin:0 auto;padding:48px 24px}
+  header h1{font-size:32px;letter-spacing:.5px}
+  header p{color:var(--soft);margin-top:8px}
+  .me{margin-top:10px;font-size:14px;color:var(--soft)}
+  .me a{color:var(--brand)}
+  h2{margin:36px 0 16px;font-size:20px;border-left:4px solid var(--brand);padding-left:10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 24px rgba(15,92,64,.06)}
+  .card h3{font-size:17px}
+  .card p{font-size:14px;color:var(--soft)}
+  .tag{display:inline-block;font-size:12px;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:2px 10px;width:fit-content}
+  .btn{margin-top:auto;display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:var(--brand);border-radius:10px;padding:8px 14px;font-size:14px;width:fit-content}
+  .btn.alt{background:var(--brand-soft);color:var(--brand)}
+  footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--soft);font-size:13px}
+  footer a{color:var(--brand)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Xingran Xu · iOS Apps</h1>
+    <p>独立开发的 iOS 应用与游戏合集。所有 App 均已上架 App Store，处理过程尽量在端侧完成，保护隐私。</p>
+    <div class="me">开发者：星然 许（Xingran Xu）　·　GitHub：<a href="https://github.com/thoexxr">thoexxr</a></div>
+  </header>
+
+  <h2>效率 / 工具</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">效率 · 离线扫描</span>
+      <h3>ScanFlow: 文档扫描 · 公式识别</h3>
+      <p>完全离线的本地扫描仪：边缘检测、透视校正、滤镜；本地提取文字、表格、图片，数学公式端上识别为 LaTeX；导出 PDF / Markdown / 文本 / LaTeX。数据不上传服务器，3 天试用后一次买断。</p>
+      <a class="btn" href="https://apps.apple.com/us/app/scanflow-doc-scanner-ocr/id6824808211">App Store 下载</a>
+    </div>
+    <div class="card">
+      <span class="tag">数学绘图 · 永久免费</span>
+      <h3>FunctionVisualizer: Graph Calc</h3>
+      <p>一元函数最多同屏 5 条、自动求交点并标注坐标；支持极坐标、参数曲线、三维曲面；函数库、参数滑块、自定义坐标轴标签，截屏保存。中英日三语。</p>
+      <a class="btn" href="https://apps.apple.com/us/app/functionvisualizer-graph-calc/id6827452934">App Store 下载</a>
+    </div>
+    <div class="card">
+      <span class="tag">电路仿真 · 教学</span>
+      <h3>Circuit Lab Simulator（电路实验室）</h3>
+      <p>原生画布上跑纯计算仿真引擎，支持示波器 YT、FFT 频谱、双光标、XY 李萨如图形，数值与网页版一致，适合电路实验与教学演示。</p>
+      <a class="btn" href="https://apps.apple.com/us/app/circuit-lab-simulator/id6834791346">App Store 下载</a>
+    </div>
+  </div>
+
+  <h2>体育 / 动作分析</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">舞蹈 · 动作对照</span>
+      <h3>DanceSense 舞蹈标准度测试</h3>
+      <p>标准示范与翻跳自动对齐，逐关节计算偏差：部位误差、逐段标准度曲线、节奏偏差、骨架对照回放；支持多人舞分析，端侧计算、无需联网，7 种界面语言。</p>
+      <a class="btn" href="https://apps.apple.com/app/id6830231014">App Store 下载</a>
+    </div>
+    <div class="card">
+      <span class="tag">羽毛球 · AI 复盘</span>
+      <h3>Badminton Analyzer</h3>
+      <p>上传比赛或训练视频，自动生成逐帧骨骼追踪、球路轨迹与击球标注，帮教练和球员复盘每一次挥拍。</p>
+      <a class="btn" href="https://apps.apple.com/cn/app/badmintonanalyzer/id6824501137">App Store 下载</a>
+    </div>
+  </div>
+
+  <h2>游戏</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">第一人称 · 抓作弊</span>
+      <h3>Proctor Simulator（监考老师模拟器）</h3>
+      <p>化身监考老师巡视考场，靠观察和"突然回头"在作弊瞬间人赃并获；学生有警觉 AI，冤枉好学生要扣分。20 关 5 章、32 个成就，接入 Game Center，五语。</p>
+      <a class="btn" href="https://apps.apple.com/cn/app/id6833468245">App Store 下载</a>
+    </div>
+    <div class="card">
+      <span class="tag">模拟经营 · 学术生态</span>
+      <h3>大学青椒晋升之路（青椒进化论）</h3>
+      <p>从专业技术十级起步，在十场聘期考核中分配科研、教学、服务与行政时间；工时随年龄递减，资历积累形成马太效应，一路晋升教授、冲击院士。完全离线、开局全随机、六语言。</p>
+      <a class="btn" href="https://apps.apple.com/us/app/%E5%A4%A7%E5%AD%A6%E9%9D%92%E6%A4%92%E6%99%8B%E5%8D%87%E4%B9%8B%E8%B7%AF/id6825444856">App Store 下载</a>
+    </div>
+    <div class="card">
+      <span class="tag">无尽跑酷 · 休闲</span>
+      <h3>Who Stole My Takeout?（谁偷了我的外卖！）</h3>
+      <p>校园无尽跑酷：跳跃、滑铲、二段跳躲避障碍，收集奶茶汉堡回血，滑板车电动车短暂无敌；追赶条显示与小偷差距。12 项成就、Game Center 榜单，五语、完全离线。</p>
+      <a class="btn" href="https://apps.apple.com/us/app/who-stole-my-takeout/id6832601421">App Store 下载</a>
+    </div>
+    <div class="card">
+      <span class="tag">文字冒险 · GAL</span>
+      <h3>东游记-八仙过海</h3>
+      <p>复古像素风文字冒险：取材八仙过海民间传说，历八道劫门、斩心魔执念，再随八仙横渡东海。528 个剧情节点、173 个选项组、12 场战斗，多分支结局。</p>
+      <a class="btn" href="https://apps.apple.com/us/app/%E4%B8%9C%E6%B8%B8%E8%AE%B0-%E5%85%AB%E4%BB%99%E8%BF%87%E6%B5%B7/id6832281686">App Store 下载</a>
+    </div>
+    <div class="card">
+      <span class="tag">3D 潜行</span>
+      <h3>别吵醒宝宝（Don't Wake the Baby 3D）</h3>
+      <p>第一人称 3D 潜行：房间里每一步、每个开关、每件被撞倒的东西都会发出声响；宝宝小床就在旁边，打扰值满格就判负。20 关递进，标准/困难双难度，全中文。</p>
+      <a class="btn alt" href="#">上架中，链接待补</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>隐私与支持：各 App 的技术支持页与隐私政策见 <a href="https://github.com/thoexxr">GitHub 仓库</a>。多数分析/扫描功能在设备本地完成，不上传个人数据。</p>
+    <p style="margin-top:8px">联系：<a href="mailto:xingran0720@gmail.com">xingran0720@gmail.com</a>　·　问题建议请在对应仓库提 Issue。</p>
+  </footer>
+</div>
+</body>
+</html>
