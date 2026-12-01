@@ -13,6 +13,7 @@
 | **ScanFlow: 文档扫描 · 公式识别** | 完全离线的本地扫描仪：文档/证件拍照自动边缘检测、透视校正、滤镜；本地提取文字、表格、图片，数学公式端上识别为 LaTeX；导出 PDF / Markdown / 文本 / LaTeX。内置 TexTeller 模型（Core AI），数据不上传服务器。3 天试用，一次买断。 | [App Store](https://apps.apple.com/us/app/scanflow-doc-scanner-ocr/id6824808211) |
 | **FunctionVisualizer: Graph Calc** | 轻量离线函数绘图工具：一元函数最多同屏 5 条、自动求交点并标注坐标；支持极坐标、参数曲线、三维曲面；23 个常用函数库、参数 a/b/c/d 滑块、自定义坐标轴标签，截屏保存。中英日三语，全部功能永久免费。 | [App Store](https://apps.apple.com/us/app/functionvisualizer-graph-calc/id6827452934) |
 | **Circuit Lab Simulator（电路实验室）** | 电路仿真与示波器：原生画布上跑纯计算仿真引擎，支持示波器 YT、FFT 频谱、双光标、XY 李萨如图形，数值与网页版一致，适合电路实验与教学演示。 | [App Store](https://apps.apple.com/us/app/circuit-lab-simulator/id6834791346) |
+| **Markly: 教师课堂助手** | 安静、私密的离线课堂管家：一屏看完当天课程与待办，四个快捷入口（选学生、点名、快评、考试）；课表带教室与上课时间，可一键全部加入日历并给每节课设闹钟；班级成绩册自动换算字母等级，考勤（出勤/迟到/缺席）自动汇总；支持学生照片与考试管理。免费，数据全留在本机。 | [App Store](https://apps.apple.com/us/app/markly-teacher-planner/id6838251842) |
 
 ### 体育 / 动作分析
 
@@ -29,7 +30,7 @@
 | **大学青椒晋升之路（青椒进化论）** | 高校教师生存模拟：从专业技术十级起步，在十场越来越苛刻的聘期考核中分配科研、教学、社会服务与行政时间；工时随年龄递减（120h→100h→80h→60h），论文基金头衔积累形成马太效应，一路晋升一级教授、冲击院士。完全离线、开局全随机、六语言。 | [App Store](https://apps.apple.com/us/app/%E5%A4%A7%E5%AD%A6%E9%9D%92%E6%A4%92%E6%99%8B%E5%8D%87%E4%B9%8B%E8%B7%AF/id6825444856) |
 | **Who Stole My Takeout?（谁偷了我的外卖！）** | 校园无尽跑酷：外卖被偷，一路横跨校园追击。上滑跳跃、下滑滑铲、二段跳；奶茶汉堡加分回血，滑板车电动车短暂无敌；追赶条显示与小偷的差距。12 项成就、Game Center 本周榜/总榜，成绩图卡可分享，五语、完全离线。 | [App Store](https://apps.apple.com/us/app/who-stole-my-takeout/id6832601421) |
 | **东游记-八仙过海** | 复古像素风文字冒险（GAL）：取材八仙过海民间传说，历八道劫门、斩心魔执念，再随八仙横渡东海。528 个剧情节点、173 个选项组、12 场战斗，多分支结局，内置 76 张角色立绘。 | [App Store](https://apps.apple.com/us/app/%E4%B8%9C%E6%B8%B8%E8%AE%B0-%E5%85%AB%E4%BB%99%E8%BF%87%E6%B5%B7/id6832281686) |
-| **别吵醒宝宝（Don't Wake the Baby 3D）** | 第一人称 3D 潜行游戏：房间里每一步、每个开关、每件被撞倒的东西都会发出声响，声音大小实时显示；宝宝小床就在旁边，打扰值满格就哇哇大哭判负。20 关递进，标准/困难双难度，全中文。 | 上架中，链接待补 |
+| **别吵醒宝宝（Don't Wake the Baby 3D）** | 第一人称 3D 潜行游戏：房间里每一步、每个开关、每件被撞倒的东西都会发出声响，声音大小实时显示；宝宝小床就在旁边，打扰值满格就哇哇大哭判负。20 关递进，标准/困难双难度，全中文。 | [App Store](https://apps.apple.com/us/app/id6835823958) |
 
 ## 隐私与支持
 
@@ -50,6 +51,8 @@
 | 谁偷了我的外卖 | [WhoStoleMyTakeout](https://github.com/thoexxr/WhoStoleMyTakeout) |
 | 东游记-八仙过海 | [dongyoujibaxian](https://github.com/thoexxr/dongyoujibaxian) |
 | 别吵醒宝宝 | [babysneak-3d](https://github.com/thoexxr/babysneak-3d) |
+| Markly | [markly-support](https://github.com/thoexxr/markly-support) |
+| PongSense（审核中） | [pongsense-support](https://github.com/thoexxr/pongsense-support) |
 
 ## 联系方式
 
