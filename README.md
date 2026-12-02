@@ -14,6 +14,7 @@
 | **FunctionVisualizer: Graph Calc** | 轻量离线函数绘图工具：一元函数最多同屏 5 条、自动求交点并标注坐标；支持极坐标、参数曲线、三维曲面；23 个常用函数库、参数 a/b/c/d 滑块、自定义坐标轴标签，截屏保存。中英日三语，全部功能永久免费。 | [App Store](https://apps.apple.com/us/app/functionvisualizer-graph-calc/id6827452934) |
 | **Circuit Lab Simulator（电路实验室）** | 电路仿真与示波器：原生画布上跑纯计算仿真引擎，支持示波器 YT、FFT 频谱、双光标、XY 李萨如图形，数值与网页版一致，适合电路实验与教学演示。 | [App Store](https://apps.apple.com/us/app/circuit-lab-simulator/id6834791346) |
 | **Markly: 教师课堂助手** | 安静、私密的离线课堂管家：一屏看完当天课程与待办，四个快捷入口（选学生、点名、快评、考试）；课表带教室与上课时间，可一键全部加入日历并给每节课设闹钟；班级成绩册自动换算字母等级，考勤（出勤/迟到/缺席）自动汇总；支持学生照片与考试管理。免费，数据全留在本机。 | [App Store](https://apps.apple.com/us/app/markly-teacher-planner/id6838251842) |
+| **ClearOut: 冰箱菜谱** | 冰箱库存管家：扫描或手动录入食材，逐样倒计时保质期；12 个菜系 240 道菜谱，每道带成品图、精确用量与编号步骤；每周计划优先消化最快坏的食材；做出来的菜可拍照存档。完全离线，8 种语言，一次买断。 | [App Store](https://apps.apple.com/cn/app/id6841341285) |
 
 ### 体育 / 动作分析
 
@@ -52,6 +53,7 @@
 | 东游记-八仙过海 | [dongyoujibaxian](https://github.com/thoexxr/dongyoujibaxian) |
 | 别吵醒宝宝 | [babysneak-3d](https://github.com/thoexxr/babysneak-3d) |
 | Markly | [markly-support](https://github.com/thoexxr/markly-support) |
+| ClearOut | [clearout-legal](https://github.com/thoexxr/clearout-legal) |
 | PongSense（审核中） | [pongsense-support](https://github.com/thoexxr/pongsense-support) |
 
 ## 联系方式
