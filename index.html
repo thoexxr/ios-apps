@@ -16,7 +16,10 @@
   h2{margin:36px 0 16px;font-size:20px;border-left:4px solid var(--brand);padding-left:10px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 24px rgba(15,92,64,.06)}
-  .card h3{font-size:17px}
+  .hd{display:flex;align-items:center;gap:12px}
+  .appicon{width:64px;height:64px;border-radius:14px;border:1px solid var(--line);flex:0 0 auto;display:block;background:#fff}
+  .hd h3{font-size:17px;line-height:1.3;min-width:0}
+  .ph{width:64px;height:64px;border-radius:14px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:600;flex:0 0 auto}
   .card p{font-size:14px;color:var(--soft)}
   .tag{display:inline-block;font-size:12px;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:2px 10px;width:fit-content}
   .btn{margin-top:auto;display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:var(--brand);border-radius:10px;padding:8px 14px;font-size:14px;width:fit-content}
@@ -30,38 +33,53 @@
   <header>
     <h1>Xingran Xu · iOS Apps</h1>
     <p>独立开发的 iOS 应用与游戏合集。所有 App 均已上架 App Store，处理过程尽量在端侧完成，保护隐私。</p>
-    <div class="me">开发者：星然 许（Xingran Xu）　·　GitHub：<a href="https://github.com/thoexxr">thoexxr</a></div>
+    <div class="me">开发者：星然 许（Xingran Xu）　·　GitHub：<a href="https://github.com/thoexxr">thoexxr</a>　·　App Store：<a href="https://apps.apple.com/us/developer/xingran-xu/id6824488560">开发者主页</a></div>
   </header>
 
   <h2>效率 / 工具</h2>
   <div class="grid">
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/37/21/c8372162-64df-452e-a2d3-302b282fd9a4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="ScanFlow 图标" width="64" height="64" loading="lazy">
+        <h3>ScanFlow: 文档扫描 · 公式识别</h3>
+      </div>
       <span class="tag">效率 · 离线扫描</span>
-      <h3>ScanFlow: 文档扫描 · 公式识别</h3>
       <p>完全离线的本地扫描仪：边缘检测、透视校正、滤镜；本地提取文字、表格、图片，数学公式端上识别为 LaTeX；导出 PDF / Markdown / 文本 / LaTeX。数据不上传服务器，3 天试用后一次买断。</p>
       <a class="btn" href="https://apps.apple.com/us/app/scanflow-doc-scanner-ocr/id6824808211">App Store 下载</a>
     </div>
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/f7/65/99f76553-dbf7-ab03-1060-c5f0daf52ad8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="FunctionVisualizer 图标" width="64" height="64" loading="lazy">
+        <h3>FunctionVisualizer: Graph Calc</h3>
+      </div>
       <span class="tag">数学绘图 · 永久免费</span>
-      <h3>FunctionVisualizer: Graph Calc</h3>
       <p>一元函数最多同屏 5 条、自动求交点并标注坐标；支持极坐标、参数曲线、三维曲面；函数库、参数滑块、自定义坐标轴标签，截屏保存。中英日三语。</p>
       <a class="btn" href="https://apps.apple.com/us/app/functionvisualizer-graph-calc/id6827452934">App Store 下载</a>
     </div>
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/7b/7c/007b7c2c-e6ee-5f46-a294-476f16aefc6b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="Circuit Lab 图标" width="64" height="64" loading="lazy">
+        <h3>Circuit Lab Simulator（电路实验室）</h3>
+      </div>
       <span class="tag">电路仿真 · 免费</span>
-      <h3>Circuit Lab Simulator（电路实验室）</h3>
       <p>原生画布上跑纯计算仿真引擎，33 种元件，支持示波器 YT、FFT 频谱、双光标、XY 李萨如图形；1.2.1 改横屏布局、新增德语（7 种语言），完全免费、离线无广告。</p>
       <a class="btn" href="https://apps.apple.com/us/app/circuit-lab-simulator/id6834791346">App Store 下载</a>
     </div>
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/91/bf/b091bf11-8292-6156-ad3a-8cb1b0f95a8c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="Markly 图标" width="64" height="64" loading="lazy">
+        <h3>Markly: Teacher Planner</h3>
+      </div>
       <span class="tag">课堂管理 · 离线</span>
-      <h3>Markly: Teacher Planner</h3>
       <p>一屏看完当天课程与待办，四个快捷入口（选学生、点名、快评、考试）；课表可一键全部加入日历并给每节课设闹钟；成绩册自动换算字母等级、考勤自动汇总；学生照片与考试管理。数据全留在本机。</p>
       <a class="btn" href="https://apps.apple.com/us/app/markly-teacher-planner/id6838251842">App Store 下载</a>
     </div>
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/18/90/7d189063-b97c-47bd-edce-fafa6867b2a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="ClearOut 图标" width="64" height="64" loading="lazy">
+        <h3>ClearOut: 冰箱菜谱</h3>
+      </div>
       <span class="tag">生活 · 冰箱菜谱</span>
-      <h3>ClearOut: 冰箱菜谱</h3>
       <p>扫描或手动录入食材，逐样倒计时保质期；12 个菜系 240 道菜谱带成品图与步骤，每周计划优先消化最快坏的；成品拍照存档。完全离线，8 种语言。</p>
       <a class="btn" href="https://apps.apple.com/cn/app/id6841341285">App Store 下载</a>
     </div>
@@ -70,48 +88,79 @@
   <h2>体育 / 动作分析</h2>
   <div class="grid">
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/c9/55/eac955c6-8d4d-3c5f-2042-5e188ea80b59/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="DanceSense 图标" width="64" height="64" loading="lazy">
+        <h3>DanceSense 舞蹈标准度测试</h3>
+      </div>
       <span class="tag">舞蹈 · 动作对照</span>
-      <h3>DanceSense 舞蹈标准度测试</h3>
-      <p>标准示范与翻跳自动对齐，逐关节计算偏差：部位误差、逐段标准度曲线、节奏偏差、骨架对照回放；支持多人舞分析，端侧计算、无需联网，7 种界面语言。</p>
-      <a class="btn" href="https://apps.apple.com/app/id6830231014">App Store 下载</a>
+      <p>标准示范与翻跳自动对齐，逐关节计算偏差：部位误差、逐段标准度曲线、节奏偏差、骨架对照回放；多人舞一次给出全员分数与排行，骨架叠加视频可导出。端侧计算、无需联网，10 种界面语言。</p>
+      <a class="btn" href="https://apps.apple.com/cn/app/dancesense-dance-accuracy/id6830231014">App Store 下载</a>
+      <a class="btn alt" href="https://www.polariton.org/index.php/ios-application/dancesense/">功能详解 →</a>
     </div>
     <div class="card">
+      <div class="hd">
+        <div class="ph" aria-hidden="true">羽</div>
+        <h3>Badminton Analyzer</h3>
+      </div>
       <span class="tag">羽毛球 · AI 复盘</span>
-      <h3>Badminton Analyzer</h3>
       <p>上传比赛或训练视频，自动生成逐帧骨骼追踪、球路轨迹与击球标注，帮教练和球员复盘每一次挥拍。</p>
-      <a class="btn" href="https://apps.apple.com/cn/app/badmintonanalyzer/id6824501137">App Store 下载</a>
+      <span class="btn alt" style="cursor:default">暂时从 App Store 下架</span>
+    </div>
+    <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/65/da/a465dae6-ac87-0bed-61d0-b7ecc126eb74/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="Table Tennis Analyzer 图标" width="64" height="64" loading="lazy">
+        <h3>Table Tennis Analyzer（PongSense）</h3>
+      </div>
+      <span class="tag">乒乓 · 逐球复盘</span>
+      <p>把手机架在球台侧面拍一段对打，自动识别每一颗球：什么球、在球拍哪个位置击球、手腕怎么动。固定球台 + 固定机位一次标定，全部在手机上完成，不联网、不上传视频。</p>
+      <a class="btn" href="https://apps.apple.com/us/app/pongsense/id6837156566">App Store 下载</a>
     </div>
   </div>
 
   <h2>游戏</h2>
   <div class="grid">
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/32/c7/0832c712-274e-96e0-95bd-7e37c6312b82/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg" alt="Proctor Simulator 图标" width="64" height="64" loading="lazy">
+        <h3>Proctor Simulator（监考老师模拟器）</h3>
+      </div>
       <span class="tag">第一人称 · 抓作弊</span>
-      <h3>Proctor Simulator（监考老师模拟器）</h3>
       <p>化身监考老师巡视考场，靠观察和"突然回头"在作弊瞬间人赃并获；学生有警觉 AI，冤枉好学生要扣分。20 关 5 章、32 个成就，接入 Game Center，五语。</p>
-      <a class="btn" href="https://apps.apple.com/cn/app/id6833468245">App Store 下载</a>
+      <a class="btn" href="https://apps.apple.com/us/app/proctor-simulator/id6833468245">App Store 下载</a>
     </div>
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/7a/fc/ac7afc90-89f8-97dd-121c-dedb37b55d61/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="大学青椒晋升之路 图标" width="64" height="64" loading="lazy">
+        <h3>大学青椒晋升之路（青椒进化论）</h3>
+      </div>
       <span class="tag">模拟经营 · 学术生态</span>
-      <h3>大学青椒晋升之路（青椒进化论）</h3>
       <p>从专业技术十级起步，在十场聘期考核中分配科研、教学、服务与行政时间；工时随年龄递减，资历积累形成马太效应，一路晋升教授、冲击院士。完全离线、开局全随机、六语言。</p>
       <a class="btn" href="https://apps.apple.com/us/app/%E5%A4%A7%E5%AD%A6%E9%9D%92%E6%A4%92%E6%99%8B%E5%8D%87%E4%B9%8B%E8%B7%AF/id6825444856">App Store 下载</a>
     </div>
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/ae/35/beae35d8-a3c6-cd81-91a2-f676ab677fbb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" alt="Who Stole My Takeout 图标" width="64" height="64" loading="lazy">
+        <h3>Who Stole My Takeout?（谁偷了我的外卖！）</h3>
+      </div>
       <span class="tag">无尽跑酷 · 休闲</span>
-      <h3>Who Stole My Takeout?（谁偷了我的外卖！）</h3>
       <p>校园无尽跑酷：跳跃、滑铲、二段跳躲避障碍，收集奶茶汉堡回血，滑板车电动车短暂无敌；追赶条显示与小偷差距。12 项成就、Game Center 榜单，五语、完全离线。</p>
       <a class="btn" href="https://apps.apple.com/us/app/who-stole-my-takeout/id6832601421">App Store 下载</a>
     </div>
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/b6/c0/60b6c0c2-bb3d-623c-bd41-25456930ae21/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg" alt="东游记-八仙过海 图标" width="64" height="64" loading="lazy">
+        <h3>东游记-八仙过海</h3>
+      </div>
       <span class="tag">文字冒险 · GAL</span>
-      <h3>东游记-八仙过海</h3>
       <p>复古像素风文字冒险：取材八仙过海民间传说，历八道劫门、斩心魔执念，再随八仙横渡东海。528 个剧情节点、173 个选项组、12 场战斗，多分支结局。</p>
       <a class="btn" href="https://apps.apple.com/us/app/%E4%B8%9C%E6%B8%B8%E8%AE%B0-%E5%85%AB%E4%BB%99%E8%BF%87%E6%B5%B7/id6832281686">App Store 下载</a>
     </div>
     <div class="card">
+      <div class="hd">
+        <img class="appicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/09/d0/0d09d05c-3528-9144-7a4f-876be74651bc/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg" alt="别吵醒宝宝 图标" width="64" height="64" loading="lazy">
+        <h3>别吵醒宝宝（Don't Wake the Baby 3D）</h3>
+      </div>
       <span class="tag">3D 潜行</span>
-      <h3>别吵醒宝宝（Don't Wake the Baby 3D）</h3>
       <p>第一人称 3D 潜行：房间里每一步、每个开关、每件被撞倒的东西都会发出声响；宝宝小床就在旁边，打扰值满格就判负。20 关递进，标准/困难双难度，全中文。</p>
       <a class="btn" href="https://apps.apple.com/us/app/id6835823958">App Store 下载</a>
     </div>
@@ -119,7 +168,7 @@
 
   <footer>
     <p>隐私与支持：各 App 的技术支持页与隐私政策见 <a href="https://github.com/thoexxr">GitHub 仓库</a>。多数分析/扫描功能在设备本地完成，不上传个人数据。</p>
-    <p style="margin-top:8px">联系：<a href="mailto:xingran0720@gmail.com">xingran0720@gmail.com</a>　·　问题建议请在对应仓库提 Issue。</p>
+    <p style="margin-top:8px">图标版权归各 App 所有，取自 App Store 官方资源。联系：<a href="mailto:xingran0720@gmail.com">xingran0720@gmail.com</a>　·　问题建议请在对应仓库提 Issue。</p>
   </footer>
 </div>
 </body>
