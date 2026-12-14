@@ -20,8 +20,8 @@
 
 | 图标 | App | 简介 | 下载 |
 |---|---|---|---|
-| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/c9/55/eac955c6-8d4d-3c5f-2042-5e188ea80b59/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="DanceSense"> | **DanceSense 舞蹈标准度测试** | 上传标准示范和自己的翻跳，DTW 时序对齐后逐关节计算偏差：手臂/腿/躯干/头部误差一目了然，逐段标准度曲线、抢拍拖拍标注、骨架对照回放（误差绿→黄→红）。总分 = 姿势 60% + 节奏 40%，不给「90 分即满分」的抬分，动作差异如实进分数。多人舞一次给出全员分数与排行，骨架叠加视频可导出。端侧计算、无需联网，10 种界面语言。 | [App Store](https://apps.apple.com/cn/app/dancesense-dance-accuracy/id6830231014) |
-| — | **Badminton Analyzer** | AI 羽毛球动作分析：上传比赛或训练视频，自动生成逐帧骨骼追踪、球路轨迹与击球标注，帮教练和球员复盘每一次挥拍。目前暂时从 App Store 下架，恢复会在这里更新。 | 暂时下架 |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/17/87/8a17879b-dcf5-1d4b-4c21-02de13284c96/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="DanceSense"> | **DanceSense 舞蹈标准度测试** | 上传标准示范和自己的翻跳，DTW 时序对齐后逐关节计算偏差：手臂/腿/躯干/头部误差一目了然，逐段标准度曲线、抢拍拖拍标注、骨架对照回放（误差绿→黄→红）。总分 = 姿势 60% + 节奏 40%，不给「90 分即满分」的抬分，动作差异如实进分数。多人舞一次给出全员分数与排行，骨架叠加视频可导出。端侧计算、无需联网，10 种界面语言。 | [App Store](https://apps.apple.com/cn/app/dancesense-dance-accuracy/id6830231014) |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/83/b0/6d83b099-6bf9-6339-28a7-621478c3e1de/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="Badminton Analyzer"> | **Badminton Analyzer（羽球比賽分析大師）** | AI 羽毛球动作分析：上传比赛或训练视频，自动生成逐帧骨骼追踪、球路轨迹与击球标注，帮教练和球员复盘每一次挥拍。 | [App Store](https://apps.apple.com/hk/app/id6824501137) |
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/65/da/a465dae6-ac87-0bed-61d0-b7ecc126eb74/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="PongSense"> | **Table Tennis Analyzer（PongSense）** | 乒乓球逐球复盘：手机架在球台侧面拍一段对打，自动识别每一颗球的球种、击球时球拍位置与手腕动作；固定球台 + 固定机位一次标定，MoG 背景减除滤掉静态误检。全部在手机本地完成，不联网、不上传视频。 | [App Store](https://apps.apple.com/us/app/pongsense/id6837156566) |
 
 ### 游戏
@@ -33,6 +33,7 @@
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/ae/35/beae35d8-a3c6-cd81-91a2-f676ab677fbb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="谁偷了我的外卖"> | **Who Stole My Takeout?（谁偷了我的外卖！）** | 校园无尽跑酷：外卖被偷，一路横跨校园追击。上滑跳跃、下滑滑铲、二段跳；奶茶汉堡加分回血，滑板车电动车短暂无敌；追赶条显示与小偷的差距。12 项成就、Game Center 本周榜/总榜，成绩图卡可分享，五语、完全离线。 | [App Store](https://apps.apple.com/us/app/who-stole-my-takeout/id6832601421) |
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/b6/c0/60b6c0c2-bb3d-623c-bd41-25456930ae21/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg" width="40" height="40" alt="东游记-八仙过海"> | **东游记-八仙过海** | 复古像素风文字冒险（GAL）：取材八仙过海民间传说，历八道劫门、斩心魔执念，再随八仙横渡东海。528 个剧情节点、173 个选项组、12 场战斗，多分支结局，内置 76 张角色立绘。 | [App Store](https://apps.apple.com/us/app/%E4%B8%9C%E6%B8%B8%E8%AE%B0-%E5%85%AB%E4%BB%99%E8%BF%87%E6%B5%B7/id6832281686) |
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/09/d0/0d09d05c-3528-9144-7a4f-876be74651bc/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg" width="40" height="40" alt="别吵醒宝宝"> | **别吵醒宝宝（Don't Wake the Baby 3D）** | 第一人称 3D 潜行游戏：房间里每一步、每个开关、每件被撞倒的东西都会发出声响，声音大小实时显示；宝宝小床就在旁边，打扰值满格就哇哇大哭判负。20 关递进，标准/困难双难度，全中文。 | [App Store](https://apps.apple.com/us/app/id6835823958) |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/20/0c/d5200c8a-d4be-e4eb-8fff-a77c86ac39c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="英语单词修仙传"> | **英语单词修仙传** | 把背单词做成修仙冒险：答对单词出招斩妖，连击涨修为，血量告急就渡劫突破，从炼气、筑基一路修到飞升；十部词经覆盖中考、高考、四级、六级等共 17000+ 词条。 | [App Store](https://apps.apple.com/us/app/id6843561814) |
 
 > 图标取自 App Store 官方资源，版权归各 App 所有；本地副本在 `icons/` 目录，尺寸 160×160。
 
