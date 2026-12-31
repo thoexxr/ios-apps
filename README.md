@@ -39,7 +39,7 @@
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/09/d0/0d09d05c-3528-9144-7a4f-876be74651bc/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg" width="40" height="40" alt="别吵醒宝宝"> | **别吵醒宝宝（Don't Wake the Baby 3D）** | 第一人称 3D 潜行游戏：房间里每一步、每个开关、每件被撞倒的东西都会发出声响，声音大小实时显示；宝宝小床就在旁边，打扰值满格就哇哇大哭判负。20 关递进，标准/困难双难度，全中文。 | 暂时下架 |
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/2d/d5/562dd501-3059-08eb-574f-e3de0b7c312a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="英语单词修仙传"> | **英语单词修仙传** | 把背单词做成修仙冒险：答对单词出招斩妖，连击涨修为，血量告急就渡劫突破，从炼气、筑基一路修到飞升；十部词经覆盖中考、高考、四级、六级等共 17000+ 词条。 | [App Store](https://apps.apple.com/us/app/id6843561814) |
 
-> 图标取自 App Store 官方资源，版权归各 App 所有；本地副本在 `icons/` 目录，尺寸 160×160。
+> 图标取自 App Store 官方资源（256×256bb），版权归各 App 所有。
 
 ## 隐私与支持
 
@@ -54,7 +54,7 @@
 | FunctionVisualizer | [FunctionVisualizer](https://github.com/thoexxr/FunctionVisualizer) |
 | Circuit Lab Simulator | [circuit-lab-site](https://github.com/thoexxr/circuit-lab-site) |
 | DanceSense | [DanceSense-site](https://github.com/thoexxr/DanceSense-site) |
-| Badminton Analyzer | [Badminton-Analyzer](https://github.com/thoexxr/Badminton-Analyzer) |
+| Badminton Analyzer | [badminton-support](https://github.com/thoexxr/badminton-support) |
 | PongSense | [pongsense-support](https://github.com/thoexxr/pongsense-support) |
 | Proctor Simulator | [Proctor-Simulator](https://github.com/thoexxr/Proctor-Simulator) |
 | 青椒进化论 | [FacultyTycoon](https://github.com/thoexxr/FacultyTycoon) |
@@ -63,6 +63,11 @@
 | 别吵醒宝宝 | [babysneak-3d](https://github.com/thoexxr/babysneak-3d) |
 | Markly | [markly-support](https://github.com/thoexxr/markly-support) |
 | ClearOut | [clearout-legal](https://github.com/thoexxr/clearout-legal) |
+| 寻物雷达（BLEFinder） | [blefinder](https://github.com/thoexxr/blefinder) |
+| OpticBench 光学平台 | [opticbench-site](https://github.com/thoexxr/opticbench-site) |
+| EmotionLens | [emotion-analyzer-support](https://github.com/thoexxr/emotion-analyzer-support) |
+| 英语单词修仙传 | [vocab-monster-support](https://github.com/thoexxr/vocab-monster-support) |
+| TouchModeler: 3D Modeler | [touchmodeler-support](https://github.com/thoexxr/touchmodeler-support) |
 
 ## 联系方式
 
