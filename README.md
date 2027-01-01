@@ -26,7 +26,7 @@
 |---|---|---|---|
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/20/d4/0720d48f-3414-0309-28e0-0d71ae34e250/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="DanceSense"> | **DanceSense 舞蹈标准度测试** | 上传标准示范和自己的翻跳，DTW 时序对齐后逐关节计算偏差：手臂/腿/躯干/头部误差一目了然，逐段标准度曲线、抢拍拖拍标注、骨架对照回放（误差绿→黄→红）。总分 = 姿势 60% + 节奏 40%，不给「90 分即满分」的抬分，动作差异如实进分数。多人舞一次给出全员分数与排行，骨架叠加视频可导出。端侧计算、无需联网，10 种界面语言。 | [App Store](https://apps.apple.com/cn/app/dancesense-dance-accuracy/id6830231014) |
 | <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/77/b7/a977b7b2-fff9-396c-8cb2-f5405bf49fbb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg" width="40" height="40" alt="Badminton Analyzer"> | **Badminton Analyzer（羽球比賽分析大師）** | AI 羽毛球动作分析：上传比赛或训练视频，自动生成逐帧骨骼追踪、球路轨迹与击球标注，帮教练和球员复盘每一次挥拍。 | [App Store](https://apps.apple.com/hk/app/id6824501137) |
-| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/65/da/a465dae6-ac87-0bed-61d0-b7ecc126eb74/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="PongSense"> | **Table Tennis Analyzer（PongSense）** | 乒乓球逐球复盘：手机架在球台侧面拍一段对打，自动识别每一颗球的球种、击球时球拍位置与手腕动作；固定球台 + 固定机位一次标定，MoG 背景减除滤掉静态误检。全部在手机本地完成，不联网、不上传视频。 | [App Store](https://apps.apple.com/us/app/pongsense/id6837156566) |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/eb/ab/23ebabbc-e426-a872-264b-e8fb82d77919/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg" width="40" height="40" alt="PongSense"> | **Table Tennis Analyzer（PongSense）** | 乒乓球逐球复盘：手机架在球台侧面拍一段对打，自动识别每一颗球的球种、击球时球拍位置与手腕动作；固定球台 + 固定机位一次标定，MoG 背景减除滤掉静态误检。全部在手机本地完成，不联网、不上传视频。 | [App Store](https://apps.apple.com/us/app/pongsense/id6837156566) |
 
 ### 游戏
 
